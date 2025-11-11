@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Jeruk - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🍊 Buah Jeruk</h1>
+    <p>Buah segar yang kaya vitamin C dan menyegarkan tubuh!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Jeruk adalah buah yang memiliki rasa manis hingga asam dengan aroma yang menyegarkan. 
+        Kulitnya berwarna oranye dan mengandung banyak air. 
+        Jeruk terkenal sebagai sumber vitamin C yang membantu menjaga daya tahan tubuh 
+        dan menyehatkan kulit. 
+        Buah ini bisa dimakan langsung atau dijadikan jus yang menyegarkan.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Jeruk</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioJeruk.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+     
+      <h2>🔊 Suara / Narasi Tentang Jeruk</h2>
+      <audio id="audioJeruk" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Jeruk merupakan buah tropis yang segar dan kaya manfaat. 
+        Kandungan vitamin C-nya tinggi, membantu menjaga imunitas dan kesehatan kulit. 
+        Jeruk sering dikonsumsi langsung, dijadikan jus, atau digunakan sebagai bahan makanan dan minuman lainnya.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Jeruk 🍊</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio
+    const audio = document.getElementById('audioJeruk');
+    const btn = document.getElementById('playBtn');
+
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸️ Jeda Narasi';
+      } else {
+        audio.pause();
+        btn.textContent = '▶ Mainkan Narasi';
+      }
+    });
+  </script>
+</body>
+</html>

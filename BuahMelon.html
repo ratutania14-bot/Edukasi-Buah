@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Melon - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🍈 Buah Melon</h1>
+    <p>Buah segar berwarna hijau kekuningan dengan rasa manis yang menyejukkan, cocok untuk pencuci mulut!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Melon adalah buah berbentuk bulat dengan kulit hijau kekuningan dan daging buah berwarna hijau muda atau oranye.
+        Rasanya manis dan menyegarkan, serta mengandung banyak air sehingga cocok untuk menghidrasi tubuh.
+        Melon juga kaya akan vitamin A, C, dan antioksidan yang baik untuk kesehatan kulit dan sistem kekebalan tubuh.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Melon</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioMelon.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+     
+      <h2>🔊 Suara / Narasi Tentang Melon</h2>
+      <audio id="audioMelon" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+    </section>
+
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Melon merupakan buah yang menyegarkan dengan rasa manis alami.
+        Kandungan airnya yang tinggi membuatnya cocok dikonsumsi di cuaca panas.
+        Selain enak, melon juga membantu menjaga kesehatan kulit dan memenuhi kebutuhan cairan tubuh.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Melon 🍈</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio (opsional)
+    const audio = document.getElementById('audioMelon');
+    const btn = document.getElementById('playBtn');
+
+    if (btn) {
+      btn.addEventListener('click', () => {
+        if (audio.paused) {
+          audio.play();
+          btn.textContent = '⏸️ Jeda Narasi';
+        } else {
+          audio.pause();
+          btn.textContent = '▶ Mainkan Narasi';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

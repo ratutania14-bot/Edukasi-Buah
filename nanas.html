@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Nanas - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🍍 Buah Nanas</h1>
+    <p>Buah tropis yang segar, manis-asam, dan kaya manfaat!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Nanas adalah buah tropis yang memiliki kulit berduri dan daging buah berwarna kuning cerah. 
+        Rasanya manis bercampur sedikit asam dan sangat menyegarkan. 
+        Nanas kaya akan vitamin C, mangan, serta enzim bromelain yang membantu pencernaan 
+        dan meningkatkan daya tahan tubuh. 
+        Buah ini sering dikonsumsi langsung atau dijadikan jus, selai, dan bahan masakan.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Nanas</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioNanas.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+      <h2>🔊 Suara / Narasi Tentang Nanas</h2>
+      <audio id="audioNanas" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-6.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+
+     
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Nanas merupakan buah tropis yang terkenal karena rasa manis-asamnya yang khas dan menyegarkan. 
+        Buah ini kaya akan vitamin C dan enzim bromelain yang baik untuk sistem pencernaan. 
+        Nanas sering dijadikan bahan jus, rujak, hingga masakan seperti nasi goreng nanas khas Thailand.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Nanas 🍍</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio
+    const audio = document.getElementById('audioNanas');
+    const btn = document.getElementById('playBtn');
+
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸️ Jeda Narasi';
+      } else {
+        audio.pause();
+        btn.textContent = '▶ Mainkan Narasi';
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Naga - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🐉 Buah Naga</h1>
+    <p>Buah eksotis dengan warna mencolok dan kaya akan manfaat kesehatan!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Buah naga adalah buah tropis yang berasal dari tanaman kaktus. Kulitnya berwarna merah muda 
+        dengan sisik hijau menyerupai naga, sementara daging buahnya bisa berwarna putih atau merah 
+        dengan bintik-bintik biji hitam kecil. Rasanya manis dan menyegarkan. 
+        Buah naga mengandung banyak vitamin C, serat, dan antioksidan yang baik untuk pencernaan serta daya tahan tubuh.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Buah Naga</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioBuahNaga.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+      <h2>🔊 Suara / Narasi Tentang Buah Naga</h2>
+      <audio id="audioBuahNaga" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-11.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+
+     
+
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Buah naga memiliki kulit berwarna merah mencolok dan daging buah yang lembut serta manis. 
+        Selain enak dimakan langsung, buah ini juga sering dijadikan jus atau campuran salad. 
+        Kandungan vitamin dan antioksidannya membantu menjaga kesehatan kulit dan tubuh.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Buah Naga 🐉</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio
+    const audio = document.getElementById('audioBuahNaga');
+    const btn = document.getElementById('playBtn');
+
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸️ Jeda Narasi';
+      } else {
+        audio.pause();
+        btn.textContent = '▶ Mainkan Narasi';
+      }
+    });
+  </script>
+</body>
+</html>

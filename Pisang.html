@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Pisang - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🍌 Buah Pisang</h1>
+    <p>Buah tropis yang lembut, manis, dan kaya energi!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Pisang adalah buah berbentuk lonjong dengan kulit berwarna kuning saat matang. 
+        Rasanya manis, teksturnya lembut, dan sering dijadikan makanan pencuci mulut atau camilan sehat. 
+        Pisang mengandung banyak kalium, serat, dan vitamin B6 yang baik untuk tubuh.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Pisang</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioPisang.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+
+      <h2>🔊 Suara / Narasi Tentang Pisang</h2>
+      <audio id="audioPisang" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+
+      
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Pisang adalah buah tropis yang sangat populer dan bergizi. 
+        Buah ini memberikan energi cepat dan cocok dikonsumsi sebelum berolahraga. 
+        Selain dimakan langsung, pisang juga bisa diolah menjadi gorengan, smoothie, atau kue.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Pisang 🍌</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio
+    const audio = document.getElementById('audioPisang');
+    const btn = document.getElementById('playBtn');
+
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸️ Jeda Narasi';
+      } else {
+        audio.pause();
+        btn.textContent = '▶ Mainkan Narasi';
+      }
+    });
+  </script>
+</body>
+</html>

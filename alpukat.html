@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Alpukat - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🥑 Buah Alpukat</h1>
+    <p>Buah lembut yang kaya nutrisi, cocok untuk jus, salad, dan roti panggang!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Alpukat adalah buah berwarna hijau dengan daging lembut bertekstur creamy dan biji besar di tengahnya.
+        Rasanya gurih dan sedikit manis, kaya akan lemak sehat, vitamin E, dan serat.
+        Buah ini sering digunakan untuk membuat jus, guacamole, salad, atau tambahan roti panggang.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Alpukat</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioAlpukat.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+     
+      <h2>🔊 Suara / Narasi Tentang Alpukat</h2>
+      <audio id="audioAlpukat" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+
+     
+
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Alpukat merupakan buah yang menyehatkan dan kaya lemak baik.
+        Kandungan nutrisinya membantu menjaga kesehatan jantung dan kulit.
+        Tak heran, alpukat sering dijuluki “emas hijau dari alam”.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Alpukat 🥑</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio
+    const audio = document.getElementById('audioAlpukat');
+    const btn = document.getElementById('playBtn');
+
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸️ Jeda Narasi';
+      } else {
+        audio.pause();
+        btn.textContent = '▶ Mainkan Narasi';
+      }
+    });
+  </script>
+</body>
+</html>

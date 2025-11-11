@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Belajar Nama Buah - Kids Edition</title>
+  <style>
+    :root{
+      --bg:#f6fbff;
+      --card:#ffffff;
+      --accent:#ffb84d;
+      --accent-2:#60c3ff;
+      --text:#123;
+      --muted:#446;
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(180deg,var(--bg),#e8f7ff);color:var(--text)}
+    header{background:var(--accent);color:#3b1f00;padding:18px 20px;display:flex;align-items:center;gap:12px}
+    header .logo{display:flex;align-items:center;gap:12px}
+    .logo .badge{width:56px;height:56px;border-radius:8px;background:linear-gradient(135deg,#ffd27a,#ff9a66);display:flex;align-items:center;justify-content:center;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,0.12)}
+    header h1{margin:0;font-size:20px}
+    header p{margin:0;font-size:13px;opacity:.9}
+
+    .container{max-width:1100px;margin:22px auto;padding:0 18px}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:18px;align-items:center}
+    .hero .intro{background:var(--card);padding:20px;border-radius:14px;box-shadow:0 8px 30px rgba(16,40,60,0.06)}
+    .hero h2{margin:0 0 8px 0}
+    .hero p{margin:0 0 12px 0;color:var(--muted)}
+    .search{display:flex;gap:8px}
+    .search input{flex:1;padding:10px 12px;border-radius:10px;border:1px solid #e6eef7;font-size:15px}
+    .search button{padding:10px 12px;border-radius:10px;border:0;background:var(--accent-2);color:white;font-weight:600}
+
+    .cards{margin-top:18px;display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px}
+    .card{background:var(--card);border-radius:12px;padding:12px;display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center;box-shadow:0 6px 20px rgba(14,30,60,0.06);cursor:pointer;transition:transform .15s,box-shadow .15s}
+    .card:hover{transform:translateY(-6px);box-shadow:0 12px 30px rgba(14,30,60,0.12)}
+    .card img{width:92px;height:92px;border-radius:12px;object-fit:cover}
+    .card h3{margin:0;font-size:16px}
+    .card small{color:var(--muted)}
+
+    .player{background:linear-gradient(180deg,#fff,#fbfffb);padding:12px;border-radius:12px;display:flex;align-items:center;gap:12px;box-shadow:0 6px 18px rgba(0,0,0,0.06)}
+    .player button{padding:8px 10px;border-radius:10px;border:0;background:var(--accent);color:#3b1f00;font-weight:700}
+
+    footer{max-width:1100px;margin:22px auto;padding:10px 18px;color:#334;border-top:1px dashed rgba(0,0,0,0.04)}
+
+    /* quiz modal */
+    .modal{position:fixed;inset:0;display:none;align-items:center;justify-content:center;background:linear-gradient(180deg,rgba(2,6,23,0.4),rgba(2,6,23,0.4));}
+    .modal .box{background:var(--card);padding:22px;border-radius:12px;max-width:460px;width:94%;box-shadow:0 20px 60px rgba(3,10,30,0.2)}
+    .btn{display:inline-block;padding:8px 12px;border-radius:12px;border:0;background:var(--accent-2);color:white;font-weight:700}
+
+    @media (max-width:800px){.hero{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <div class="badge">KB</div>
+      <div>
+        <h1>Kids Buah</h1>
+        <p>Belajar nama buah dengan gambar, suara, dan kuis seru</p>
+      </div>
+    </div>
+    <div style="margin-left:auto;display:flex;gap:10px;align-items:center">
+      <button class="btn" id="start-quiz">Mulai Kuis</button>
+      <button class="btn" id="shuffle">Acak</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="intro">
+        <h2>Kenali Nama Buah</h2>
+        <p>Pilih buah untuk melihat fakta singkat, mendengar cara pengucapan, dan menambah kosakata bahasa Indonesia & English.</p>
+
+        <div class="search" role="search">
+          <input id="search" placeholder="Cari: apel, pisang, mangga..." aria-label="Cari buah" />
+          <button id="clear">Bersihkan</button>
+        </div>
+
+        <div style="margin-top:12px;display:flex;gap:10px;flex-wrap:wrap">
+          <div class="player" id="player">
+            <div style="flex:1">
+              <strong id="player-title">Pilih buah</strong>
+              <div style="font-size:13px;color:var(--muted)">Tekan gambar untuk mendengar</div>
+            </div>
+            <div>
+              <button id="speak">🔊 Ucapkan</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <aside>
+        <div style="background:var(--card);padding:14px;border-radius:12px;box-shadow:0 8px 20px rgba(10,30,60,0.06);max-width:320px">
+          <h3 style="margin-top:0">Tips Belajar</h3>
+          <ul style="padding-left:18px;color:var(--muted)">
+            <li>Ulangi suara sampai lancar</li>
+            <li>Pasangkan gambar dengan buah nyata</li>
+            <li>Bermain kuis setiap hari 5 menit</li>
+          </ul>
+        </div>
+      </aside>
+    </section>
+
+    <section class="cards" id="cards" aria-live="polite">
+      <!-- cards injected by JS -->
+    </section>
+
+  </main>
+
+  <footer>
+    © Kids Buah · Dibuat untuk latihan. Tekan "Mulai Kuis" untuk bermain.
+  </footer>
+
+  <div class="modal" id="modal" role="dialog" aria-modal="true">
+    <div class="box" id="quiz-box">
+      <!-- quiz content -->
+    </div>
+  </div>
+
+  <script>
+    // Data: daftar buah (nama id, nama indonesia, nama english, image url, fakta singkat)
+    const fruits = [
+      {id:'apel', id_en:'apple', name:'Apel', en:'Apple', img:'https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1f1d6b4f6ad0b0e3a6e6b4d6f5b7d4f3', fact:'Buah yang sering dimakan mentah. Ada banyak varietas: Fuji, Gala, Granny Smith.'},
+      {id:'pisang', id_en:'banana', name:'Pisang', en:'Banana', img:'https://images.unsplash.com/photo-1574226516831-e1dff420e9a6?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=3e0a9c3b4d2f3a57f7c9c6a9f1e4b2c1', fact:'Sumber energi cepat dan kaya kalium.'},
+      {id:'jeruk', id_en:'orange', name:'Jeruk', en:'Orange', img:'https://images.unsplash.com/photo-1582281298057-9b1b7d7f4d66?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=b6d0a4b3e6f8c9d2a1b5c3d4e6f7a8c2', fact:'Mengandung vitamin C tinggi, segar untuk diminum atau dimakan.'},
+      {id:'mangga', id_en:'mango', name:'Mangga', en:'Mango', img:'https://images.unsplash.com/photo-1617196032845-5a2c2d99d6b4?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=7b2c1d3e4f5a6b7c8d9e0f1a2b3c4d5e', fact:'Buah tropis manis; orang Indonesia menyukai mangga harum manis.'},
+      {id:'anggur', id_en:'grape', name:'Anggur', en:'Grape', img:'https://images.unsplash.com/photo-1502741126161-b048400d7c1e?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=bb3f6d6a7c9e8f2d1b4c6a9d7e5f3a2c', fact:'Tumbuh berkelompok; bisa jadi kismis bila dikeringkan.'},
+      {id:'stroberi', id_en:'strawberry', name:'Stroberi', en:'Strawberry', img:'https://images.unsplash.com/photo-1435510867500-2b5b3b0f9c36?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=a2b3c4d5e6f7a8b9c0d1e2f3a4b5c6d7', fact:'Buah merah kecil yang manis dan populer di es krim.'},
+      {id:'pepaya', id_en:'papaya', name:'Pepaya', en:'Papaya', img:'https://images.unsplash.com/photo-1583961894846-7d3ccf6d7e46?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=c4d5e6f7a8b9c0d1e2f3a4b5c6d7e8f9', fact:'Baik untuk pencernaan, sering dimakan matang atau dibuat jus.'},
+      {id:'semangka', id_en:'watermelon', name:'Semangka', en:'Watermelon', img:'https://images.unsplash.com/photo-1567306226416-28f0efdc88ce?q=80&w=800&auto=format&fit=crop&ixlib=rb-4.0.3&s=1f1d6b4f6ad0b0e3a6e6b4d6f5b7d4f3', fact:'Buah besar, banyak air — sangat menyegarkan di cuaca panas.'}
+    ];
+
+    const cards = document.getElementById('cards');
+    const playerTitle = document.getElementById('player-title');
+    const speakBtn = document.getElementById('speak');
+    const search = document.getElementById('search');
+    const clear = document.getElementById('clear');
+
+    let current = null;
+
+    function render(list){
+      cards.innerHTML = '';
+      list.forEach(f => {
+        const el = document.createElement('button');
+        el.className = 'card';
+        el.setAttribute('data-id', f.id);
+        el.innerHTML = `
+          <img src="${f.img}" alt="Foto ${f.name}" loading="lazy" />
+          <h3>${f.name}</h3>
+          <small>${f.en}</small>
+        `;
+        el.addEventListener('click', ()=>selectFruit(f));
+        cards.appendChild(el);
+      });
+    }
+
+    function selectFruit(f){
+      current = f;
+      playerTitle.textContent = `${f.name} — ${f.en}`;
+      speak(f.name + ' . ' + f.en);
+      showFactToast(f);
+    }
+
+    function speak(text){
+      if(!('speechSynthesis' in window)) return alert('Perangkat ini tidak mendukung Text-to-Speech.');
+      const u = new SpeechSynthesisUtterance(text);
+      // try to select Indonesian voice for first word
+      const voices = speechSynthesis.getVoices();
+      // prefer bahasa Indonesia then default
+      u.lang = 'id-ID';
+      // fallback if user wants english
+      speechSynthesis.cancel();
+      speechSynthesis.speak(u);
+    }
+
+    function showFactToast(f){
+      // small floating toast inside player
+      const old = document.querySelector('.fact'); if(old) old.remove();
+      const d = document.createElement('div'); d.className='fact';
+      d.style.marginTop='8px'; d.style.fontSize='13px'; d.style.color='var(--muted)';
+      d.textContent = f.fact;
+      document.getElementById('player').appendChild(d);
+      setTimeout(()=>{d.style.opacity=1},50);
+      setTimeout(()=>{d.remove()},4500);
+    }
+
+    // search filter
+    search.addEventListener('input', e=>{
+      const q = e.target.value.trim().toLowerCase();
+      const filtered = fruits.filter(f => f.name.toLowerCase().includes(q) || f.en.toLowerCase().includes(q));
+      render(filtered);
+    });
+    clear.addEventListener('click', ()=>{search.value='';render(fruits);});
+
+    // speak button uses current fruit
+    speakBtn.addEventListener('click', ()=>{
+      if(!current) return alert('Pilih buah terlebih dahulu.');
+      speak(`${current.name}. ${current.en}`);
+    });
+
+    // shuffle
+    document.getElementById('shuffle').addEventListener('click', ()=>{
+      const shuffled = [...fruits].sort(()=>Math.random()-0.5);
+      render(shuffled);
+    });
+
+    // quiz
+    const modal = document.getElementById('modal');
+    const quizBox = document.getElementById('quiz-box');
+    document.getElementById('start-quiz').addEventListener('click', startQuiz);
+
+    function startQuiz(){
+      const pool = [...fruits].sort(()=>Math.random()-0.5).slice(0,4);
+      const correct = pool[Math.floor(Math.random()*pool.length)];
+      modal.style.display='flex';
+      quizBox.innerHTML = `
+        <h2>Siapa nama buah ini?</h2>
+        <img src="${correct.img}" alt="quiz" style="width:100%;height:180px;object-fit:cover;border-radius:8px;margin-bottom:12px" />
+        <div style="display:grid;grid-template-columns:1fr 1fr;gap:10px">${pool.map(p=>`<button class='quiz-opt' data-id='${p.id}'>${p.name}</button>`).join('')}</div>
+        <div style="margin-top:12px;display:flex;justify-content:flex-end;gap:8px">
+          <button class="btn" id="close-quiz">Tutup</button>
+        </div>
+      `;
+
+      quizBox.querySelectorAll('.quiz-opt').forEach(b=>b.addEventListener('click', (e)=>{
+        const chosen = e.currentTarget.getAttribute('data-id');
+        if(chosen===correct.id){
+          e.currentTarget.style.background='linear-gradient(90deg,#a7ffbf,#60ffb3)';
+          e.currentTarget.textContent='Benar! 🎉 ' + correct.name;
+          speak('Benar. ' + correct.name);
+        } else {
+          e.currentTarget.style.opacity=.6;
+          e.currentTarget.textContent='Salah ❌';
+          speak('Coba lagi');
+        }
+      }));
+
+      document.getElementById('close-quiz').addEventListener('click', ()=>{modal.style.display='none'});
+      modal.addEventListener('click', (ev)=>{ if(ev.target===modal) modal.style.display='none' });
+    }
+
+    // initial render
+    render(fruits);
+
+    // preload voices (some browsers load asynchronously)
+    if('speechSynthesis' in window){
+      speechSynthesis.onvoiceschanged = ()=>{};
+    }
+
+  </script>
+</body>
+</html>

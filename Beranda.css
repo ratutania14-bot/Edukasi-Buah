@@ -1,0 +1,139 @@
+/* 🌿 Style Dasar Navbar */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f7faff;
+  color: #333;
+}
+
+/* Navbar */
+.navbar {
+  background: linear-gradient(90deg, #6dd5ed, #2193b0);
+  padding: 10px 0;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
+}
+
+.navbar-container {
+  max-width: 1200px;
+  margin: auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 25px;
+}
+
+/* Logo */
+.navbar-logo {
+  color: white;
+  font-size: 1.6rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform 0.3s ease;
+}
+.navbar-logo:hover {
+  transform: scale(1.05);
+}
+
+/* Menu Link */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-link {
+  color: white;
+  text-decoration: none;
+  padding: 10px 18px;
+  border-radius: 25px;
+  font-weight: 500;
+  transition: all 0.3s ease;
+}
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.25);
+  transform: translateY(-2px);
+}
+
+/* Tombol Login */
+.btn-login {
+  background-color: white;
+  color: #2193b0;
+  padding: 8px 20px;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+.btn-login:hover {
+  background-color: #e0f7ff;
+  transform: scale(1.05);
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+.bar {
+  height: 3px;
+  width: 25px;
+  background-color: white;
+  margin: 4px 0;
+  border-radius: 2px;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Responsif */
+@media screen and (max-width: 768px) {
+  .nav-links {
+    position: absolute;
+    top: 60px;
+    left: 0;
+    right: 0;
+    background: linear-gradient(180deg, #6dd5ed, #2193b0);
+    flex-direction: column;
+    display: none;
+    padding: 10px 0;
+  }
+  .nav-links.active {
+    display: flex;
+  }
+  .hamburger {
+    display: flex;
+  }
+  .bar:nth-child(1).active {
+    transform: rotate(45deg) translate(5px, 5px);
+  }
+}
+
+/* Hero Section */
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(to bottom, #e0f7ff, #ffffff);
+}
+.hero h1 {
+  font-size: 2.2rem;
+  color: #0e6ba8;
+}
+.hero p {
+  font-size: 1.1rem;
+  color: #333;
+}
+.btn-utama {
+  display: inline-block;
+  margin-top: 15px;
+  background: #2193b0;
+  color: white;
+  padding: 10px 25px;
+  border-radius: 25px;
+  text-decoration: none;
+  transition: background 0.3s;
+}
+.btn-utama:hover {
+  background: #17697a;
+}

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Jambu Biji - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🍈 Buah Jambu Biji</h1>
+    <p>Buah segar yang kaya vitamin C dan menyehatkan tubuh!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Jambu biji adalah buah tropis berbentuk bulat atau lonjong dengan kulit berwarna hijau muda 
+        dan daging berwarna merah muda atau putih. Rasanya manis sedikit asam dan memiliki aroma segar yang khas. 
+        Jambu biji terkenal mengandung vitamin C yang tinggi, serat, serta antioksidan yang membantu meningkatkan daya tahan tubuh.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Jambu Biji</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioJambuBiji.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+
+      <h2>🔊 Suara / Narasi Tentang Jambu Biji</h2>
+      <audio id="audioJambuBiji" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+    </section>
+
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Jambu biji merupakan buah tropis yang digemari karena rasanya yang segar dan manfaat kesehatannya. 
+        Buah ini sering dikonsumsi langsung, dibuat jus, atau dijadikan bahan campuran salad. 
+        Kandungan vitamin C pada jambu biji sangat tinggi, membantu menjaga imunitas, kesehatan kulit, 
+        serta melancarkan sistem pencernaan.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Jambu Biji 🍈</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio (jika ingin ditambahkan tombol khusus)
+    const audio = document.getElementById('audioJambuBiji');
+    const btn = document.getElementById('playBtn');
+
+    if (btn) {
+      btn.addEventListener('click', () => {
+        if (audio.paused) {
+          audio.play();
+          btn.textContent = '⏸️ Jeda Narasi';
+        } else {
+          audio.pause();
+          btn.textContent = '▶ Mainkan Narasi';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

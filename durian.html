@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Durian - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🟡 Buah Durian</h1>
+    <p>Raja buah dengan aroma khas dan rasa lezat yang memanjakan lidah!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Durian dikenal sebagai “raja buah” di Asia Tenggara. Buah ini memiliki kulit keras berduri tajam 
+        dan aroma yang sangat khas. Daging buahnya lembut, berwarna kuning keemasan, dan memiliki rasa 
+        manis legit bercampur sedikit pahit. Durian kaya akan energi, lemak sehat, dan vitamin C. 
+        Meskipun baunya kuat, banyak orang menyukai kelezatan buah ini.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Durian</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioDurian.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+
+      <h2>🔊 Suara / Narasi Tentang Durian</h2>
+      <audio id="audioDurian" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-10.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+
+     
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Durian merupakan buah tropis dengan kulit berduri dan aroma yang kuat. 
+        Daging buahnya lembut serta manis legit, menjadikannya favorit banyak orang. 
+        Durian kaya energi dan vitamin, cocok dinikmati langsung atau dijadikan bahan makanan penutup.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Durian 🟡</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio
+    const audio = document.getElementById('audioDurian');
+    const btn = document.getElementById('playBtn');
+
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸️ Jeda Narasi';
+      } else {
+        audio.pause();
+        btn.textContent = '▶ Mainkan Narasi';
+      }
+    });
+  </script>
+</body>
+</html>

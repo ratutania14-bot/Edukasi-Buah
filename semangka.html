@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Semangka - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🍉 Buah Semangka</h1>
+    <p>Buah segar yang manis, berair, dan cocok dinikmati saat cuaca panas!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Semangka adalah buah besar berbentuk bulat atau lonjong dengan kulit berwarna hijau dan daging buah merah atau kuning. 
+        Rasanya manis, segar, dan mengandung banyak air, menjadikannya pilihan ideal untuk menghilangkan dahaga. 
+        Semangka juga kaya akan vitamin A, C, dan antioksidan yang baik untuk kesehatan tubuh.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Semangka</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioSemangka.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+     
+
+      <h2>🔊 Suara / Narasi Tentang Semangka</h2>
+      <audio id="audioSemangka" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+
+     
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Semangka merupakan buah tropis yang kaya air dan menyegarkan. 
+        Buah ini sering dikonsumsi langsung, dijadikan jus, atau potongan segar untuk hidangan penutup. 
+        Kandungan vitamin dan antioksidannya membantu menjaga tubuh tetap sehat dan terhidrasi dengan baik.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Semangka 🍉</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio
+    const audio = document.getElementById('audioSemangka');
+    const btn = document.getElementById('playBtn');
+
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸️ Jeda Narasi';
+      } else {
+        audio.pause();
+        btn.textContent = '▶ Mainkan Narasi';
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Manggis - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🍈 Buah Manggis</h1>
+    <p>Buah berkulit ungu dengan rasa manis dan asam yang menyegarkan, dikenal sebagai “ratu buah”.</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Manggis adalah buah tropis dengan kulit berwarna ungu tua dan daging buah putih lembut.
+        Rasanya manis berpadu sedikit asam, sangat menyegarkan.
+        Manggis kaya akan antioksidan, vitamin C, dan serat yang baik untuk kesehatan tubuh serta membantu meningkatkan daya tahan tubuh.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Manggis</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioManggis.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+     
+      <h2>🔊 Suara / Narasi Tentang Manggis</h2>
+      <audio id="audioManggis" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+    </section>
+
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Manggis dikenal sebagai buah yang kaya antioksidan dan sering disebut sebagai “ratu buah”.
+        Daging buahnya yang manis dan lembut membuatnya digemari banyak orang.
+        Selain enak, manggis juga memiliki manfaat besar bagi kesehatan kulit dan sistem imun.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Manggis 🍈</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio (opsional, jika ingin menambah tombol)
+    const audio = document.getElementById('audioManggis');
+    const btn = document.getElementById('playBtn');
+
+    if (btn) {
+      btn.addEventListener('click', () => {
+        if (audio.paused) {
+          audio.play();
+          btn.textContent = '⏸️ Jeda Narasi';
+        } else {
+          audio.pause();
+          btn.textContent = '▶ Mainkan Narasi';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+:root {
+  --merah-apel: #e74c3c;
+  --hijau-apel: #27ae60;
+  --latar: #fff7f6;
+  --putih: #ffffff;
+  --teks: #333333;
+  --bayangan: rgba(0, 0, 0, 0.08);
+}
+
+/* Reset dasar */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* 🌸 Latar belakang lembut */
+body {
+  background: linear-gradient(180deg, #fff9f9, #ffefef);
+  color: var(--teks);
+  line-height: 1.7;
+  padding: 30px 20px;
+}
+
+/* 🍎 Header */
+header {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+header h1 {
+  font-size: 2rem; /* Ukuran sedang */
+  color: var(--merah-apel);
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+header p {
+  color: #666;
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+/* 📘 Deskripsi */
+.deskripsi {
+  background: var(--putih);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px var(--bayangan);
+  margin-bottom: 25px;
+  max-width: 800px;
+  margin-inline: auto;
+  text-align: justify;
+}
+
+.deskripsi h2 {
+  color: var(--merah-apel);
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+}
+
+.deskripsi p {
+  font-size: 1rem;
+  color: #444;
+  margin-bottom: 10px;
+}
+
+.deskripsi ul {
+  list-style: circle;
+  margin-left: 20px;
+  margin-top: 10px;
+}
+
+.deskripsi li {
+  margin-bottom: 5px;
+}
+
+/* 🎥 Video & Audio */
+.media {
+  background: var(--putih);
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px var(--bayangan);
+  margin-bottom: 25px;
+  max-width: 800px;
+  margin-inline: auto;
+}
+
+.media h2 {
+  color: var(--hijau-apel);
+  font-size: 1.2rem;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+/* Ukuran video sedang dan terpusat */
+.video-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+}
+
+.video-wrapper video {
+  width: 65%;          /* ukuran sedang */
+  max-width: 550px;
+  border-radius: 15px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+  transition: transform 0.3s ease;
+}
+
+.video-wrapper video:hover {
+  transform: scale(1.02);
+}
+
+/* 🎧 Audio player */
+audio {
+  width: 100%;
+  border-radius: 10px;
+  margin: 10px 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+/* 🔘 Tombol */
+button {
+  display: block;
+  background: var(--merah-apel);
+  color: white;
+  border: none;
+  border-radius: 30px;
+  padding: 10px 25px;
+  font-size: 1rem;
+  margin: 15px auto;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(231, 76, 60, 0.4);
+}
+
+button:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+}
+
+/* Catatan kecil di bawah media */
+.note {
+  font-size: 0.85rem;
+  color: #777;
+  font-style: italic;
+  text-align: center;
+  margin-top: 5px;
+}
+
+/* 📜 Transkrip */
+.transkrip {
+  background: var(--putih);
+  padding: 25px;
+  border-radius: 15px;
+  border-left: 5px solid var(--hijau-apel);
+  box-shadow: 0 6px 15px var(--bayangan);
+  max-width: 800px;
+  margin-inline: auto;
+}
+
+.transkrip h2 {
+  color: var(--hijau-apel);
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.transkrip p {
+  color: #444;
+  font-size: 1rem;
+}
+
+/* 🦶 Footer */
+footer {
+  text-align: center;
+  color: #777;
+  margin-top: 40px;
+  font-size: 0.9rem;
+}
+
+/* 📱 Responsif */
+@media (max-width: 768px) {
+  .video-wrapper video {
+    width: 90%;
+  }
+
+  .deskripsi, .media, .transkrip {
+    padding: 20px;
+  }
+
+  button {
+    width: 100%;
+  }
+}

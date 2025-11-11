@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Ceri - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🍒 Buah Ceri</h1>
+    <p>Buah kecil berwarna merah cerah dengan rasa manis dan sedikit asam!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Ceri adalah buah kecil berbentuk bulat dengan warna merah cerah atau merah tua. 
+        Rasanya manis bercampur sedikit asam, menjadikannya favorit untuk dimakan langsung 
+        maupun dijadikan hiasan kue dan minuman. Ceri kaya akan antioksidan, vitamin C, 
+        serta melatonin yang membantu menjaga kesehatan tubuh dan kualitas tidur.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Buah Ceri</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioBuahCeri.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+      
+      <h2>🔊 Suara / Narasi Tentang Buah Ceri</h2>
+      <audio id="audioCeri" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-12.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+
+     
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Buah ceri dikenal dengan warnanya yang menarik dan rasanya yang manis menyegarkan. 
+        Selain dimakan langsung, ceri sering digunakan dalam kue, es krim, dan minuman. 
+        Kandungan vitamin C dan antioksidannya membantu menjaga daya tahan tubuh dan kulit tetap sehat.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Ceri 🍒</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio
+    const audio = document.getElementById('audioCeri');
+    const btn = document.getElementById('playBtn');
+
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸️ Jeda Narasi';
+      } else {
+        audio.pause();
+        btn.textContent = '▶ Mainkan Narasi';
+      }
+    });
+  </script>
+</body>
+</html>

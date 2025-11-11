@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Stroberi - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🍓 Buah Stroberi</h1>
+    <p>Buah merah kecil yang manis-asam dan kaya vitamin C!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Stroberi adalah buah berwarna merah cerah dengan rasa manis bercampur sedikit asam. 
+        Permukaannya ditutupi bintik kecil yang merupakan bijinya. 
+        Stroberi kaya akan vitamin C, antioksidan, dan serat yang baik untuk menjaga kesehatan kulit dan daya tahan tubuh. 
+        Buah ini sering digunakan untuk membuat jus, selai, kue, atau dimakan langsung.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Stroberi</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioStroberi.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+    
+      <h2>🔊 Suara / Narasi Tentang Stroberi</h2>
+      <audio id="audioStroberi" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-7.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+
+      
+
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Stroberi merupakan buah yang banyak digemari karena rasanya yang segar dan warnanya yang menarik. 
+        Buah ini kaya akan vitamin C dan antioksidan yang baik untuk menjaga kesehatan tubuh. 
+        Stroberi sering dijadikan bahan utama dalam minuman, kue, dan salad buah.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Stroberi 🍓</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio
+    const audio = document.getElementById('audioStroberi');
+    const btn = document.getElementById('playBtn');
+
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸️ Jeda Narasi';
+      } else {
+        audio.pause();
+        btn.textContent = '▶ Mainkan Narasi';
+      }
+    });
+  </script>
+</body>
+</html>

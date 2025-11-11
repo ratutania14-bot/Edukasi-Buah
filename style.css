@@ -1,0 +1,133 @@
+/* ==== Gaya Umum ==== */
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb, #c5e1f7);
+  background-attachment: fixed;
+  color: #084a83;
+  text-align: center;
+  overflow-x: hidden;
+}
+
+/* ==== Header ==== */
+header {
+  background: linear-gradient(to right, #90caf9, #64b5f6);
+  color: white;
+  padding: 40px 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  border-bottom-left-radius: 50px;
+  border-bottom-right-radius: 50px;
+  animation: fadeDown 1.2s ease;
+}
+
+.header-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.foto-kelompok {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #fff;
+  box-shadow: 0 0 15px rgba(255, 255, 255, 0.5);
+  margin-bottom: 15px;
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.foto-kelompok:hover {
+  transform: scale(1.1);
+  box-shadow: 0 0 25px rgba(255, 255, 255, 0.8);
+}
+
+header h1 {
+  font-size: 30px;
+  margin: 10px 0;
+  letter-spacing: 1px;
+}
+
+header p {
+  font-size: 17px;
+}
+
+/* ==== Bagian Utama ==== */
+.intro {
+  margin: 60px auto;
+  max-width: 650px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 40px;
+  border-radius: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(6px);
+  animation: fadeUp 1.5s ease;
+}
+
+.intro h2 {
+  color: #1976d2;
+  margin-bottom: 15px;
+  font-size: 26px;
+}
+
+.intro p {
+  font-size: 17px;
+  color: #084a83;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+/* ==== Tombol Start ==== */
+.btn-start {
+  display: inline-block;
+  background: linear-gradient(to right, #64b5f6, #90caf9);
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  padding: 14px 40px;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 4px 10px rgba(100, 181, 246, 0.3);
+  transition: all 0.3s ease;
+}
+
+.btn-start:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(33, 150, 243, 0.5);
+  background: linear-gradient(to right, #42a5f5, #64b5f6);
+}
+
+/* ==== Footer ==== */
+footer {
+  background: #90caf9;
+  color: white;
+  padding: 20px;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+  box-shadow: 0 -3px 10px rgba(0, 0, 0, 0.1);
+  margin-top: 60px;
+}
+
+/* ==== Animasi ==== */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeDown {
+  from {
+    opacity: 0;
+    transform: translateY(-40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

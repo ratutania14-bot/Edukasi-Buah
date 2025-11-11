@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Belimbing - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>⭐ Buah Belimbing</h1>
+    <p>Buah berbentuk bintang dengan rasa manis dan menyegarkan!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Belimbing adalah buah tropis dengan bentuk khas menyerupai bintang saat dipotong melintang. 
+        Warnanya kuning kehijauan saat matang dan memiliki rasa manis segar dengan sedikit asam. 
+        Belimbing kaya akan vitamin C, serat, dan air, sehingga baik untuk menjaga daya tahan tubuh dan membantu pencernaan. 
+        Buah ini bisa dimakan langsung atau dijadikan jus yang menyegarkan.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Belimbing</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioBelimbing.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+      
+      <h2>🔊 Suara / Narasi Tentang Belimbing</h2>
+      <audio id="audioBelimbing" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-9.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+
+     
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Belimbing merupakan buah tropis yang unik karena bentuknya menyerupai bintang. 
+        Rasanya manis dan menyegarkan, sangat cocok untuk dijadikan jus atau dimakan langsung. 
+        Buah ini mengandung banyak vitamin C dan air yang membantu menjaga kesehatan tubuh.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Belimbing ⭐</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio
+    const audio = document.getElementById('audioBelimbing');
+    const btn = document.getElementById('playBtn');
+
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸️ Jeda Narasi';
+      } else {
+        audio.pause();
+        btn.textContent = '▶ Mainkan Narasi';
+      }
+    });
+  </script>
+</body>
+</html>

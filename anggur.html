@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Anggur - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🍇 Buah Anggur</h1>
+    <p>Buah mungil yang manis, segar, dan kaya antioksidan!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Anggur adalah buah kecil yang tumbuh bergerombol dengan rasa manis atau sedikit asam. 
+        Warna buahnya bervariasi, mulai dari hijau, merah, hingga ungu tua. 
+        Anggur mengandung antioksidan tinggi seperti resveratrol yang baik untuk menjaga kesehatan jantung 
+        dan melawan radikal bebas. Buah ini dapat dimakan langsung atau dijadikan jus dan kismis.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Anggur</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioAnggur.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+    
+
+      <h2>🔊 Suara / Narasi Tentang Anggur</h2>
+      <audio id="audioAnggur" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+
+     
+
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Anggur merupakan buah yang kaya akan nutrisi dan antioksidan. 
+        Buah ini sering dikonsumsi sebagai camilan sehat, bahan jus, atau dibuat menjadi kismis. 
+        Kandungan vitaminnya membantu menjaga kesehatan kulit dan jantung, 
+        menjadikannya salah satu buah paling populer di dunia.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Anggur 🍇</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio
+    const audio = document.getElementById('audioAnggur');
+    const btn = document.getElementById('playBtn');
+
+    btn.addEventListener('click', () => {
+      if (audio.paused) {
+        audio.play();
+        btn.textContent = '⏸️ Jeda Narasi';
+      } else {
+        audio.pause();
+        btn.textContent = '▶ Mainkan Narasi';
+      }
+    });
+  </script>
+</body>
+</html>

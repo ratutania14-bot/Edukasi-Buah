@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Lengkeng - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🍇 Buah Lengkeng</h1>
+    <p>Buah kecil yang manis, segar, dan kaya manfaat!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Lengkeng adalah buah kecil berkulit cokelat muda dengan daging buah berwarna bening dan berbiji hitam di tengahnya. 
+        Rasanya manis dan segar, sering dijadikan camilan atau campuran dalam minuman dingin. 
+        Lengkeng mengandung vitamin C, zat besi, dan antioksidan yang membantu menjaga kesehatan tubuh dan meningkatkan energi.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Lengkeng</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioLengkeng.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+
+      <h2>🔊 Suara / Narasi Tentang Lengkeng</h2>
+      <audio id="audioLengkeng" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+    </section>
+
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Lengkeng adalah buah tropis yang populer di Asia Tenggara karena rasanya yang manis dan menyegarkan. 
+        Buah ini sering dikonsumsi langsung, dijadikan campuran es buah, atau olahan sirup. 
+        Lengkeng juga dikenal dapat membantu menjaga stamina, mengurangi stres, dan memperbaiki kualitas tidur berkat kandungan nutrisinya.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Lengkeng 🍇</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio (jika ingin ditambahkan tombol khusus)
+    const audio = document.getElementById('audioLengkeng');
+    const btn = document.getElementById('playBtn');
+
+    if (btn) {
+      btn.addEventListener('click', () => {
+        if (audio.paused) {
+          audio.play();
+          btn.textContent = '⏸️ Jeda Narasi';
+        } else {
+          audio.pause();
+          btn.textContent = '▶ Mainkan Narasi';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buah Rambutan - Deskripsi, Video & Audio</title>
+  <link rel="stylesheet" href="buah.css">
+</head>
+<body>
+  <header>
+    <h1>🍓 Buah Rambutan</h1>
+    <p>Buah tropis unik dengan kulit berambut dan rasa manis yang menyegarkan!</p>
+  </header>
+
+  <main>
+    <section class="deskripsi">
+      <h2>Deskripsi Singkat</h2>
+      <p>
+        Rambutan adalah buah tropis yang memiliki kulit merah dengan duri halus menyerupai rambut.
+        Daging buahnya berwarna putih bening, rasanya manis dan sedikit asam.
+        Rambutan kaya akan vitamin C, zat besi, dan antioksidan yang baik untuk daya tahan tubuh serta kesehatan kulit.
+      </p>
+    </section>
+
+    <section class="media">
+      <h2>🎥 Video Tentang Rambutan</h2>
+      <div class="video-wrapper">
+        <video controls>
+          <source src="VidioRambutan.MP4" type="video/mp4">
+          Browser Anda tidak mendukung pemutar video.
+        </video>
+      </div>
+     
+      <h2>🔊 Suara / Narasi Tentang Rambutan</h2>
+      <audio id="audioRambutan" controls>
+        <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung pemutar audio.
+      </audio>
+    </section>
+
+    <section class="transkrip">
+      <h2>🗒️ Transkrip Singkat</h2>
+      <p>
+        Rambutan dikenal sebagai buah tropis yang manis dan segar.
+        Bentuknya unik dengan kulit berambut, namun di dalamnya terdapat daging buah yang lembut dan lezat.
+        Buah ini tidak hanya nikmat, tetapi juga menyehatkan karena kaya akan vitamin dan mineral penting.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 Belajar Buah - Halaman Rambutan 🍓</p>
+  </footer>
+
+  <script>
+    // Tombol untuk memutar / jeda audio (opsional)
+    const audio = document.getElementById('audioRambutan');
+    const btn = document.getElementById('playBtn');
+
+    if (btn) {
+      btn.addEventListener('click', () => {
+        if (audio.paused) {
+          audio.play();
+          btn.textContent = '⏸️ Jeda Narasi';
+        } else {
+          audio.pause();
+          btn.textContent = '▶ Mainkan Narasi';
+        }
+      });
+    }
+  </script>
+</body>
+</html>

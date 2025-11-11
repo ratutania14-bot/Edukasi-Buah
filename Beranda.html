@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Beranda Ekspor Buah</title>
+  <link rel="stylesheet" href="Beranda.css">
+</head>
+<body>
+  <!-- 🌿 Navbar -->
+  <nav class="navbar">
+    <div class="navbar-container">
+      <a href="#" class="navbar-logo">🍍 Kebun Pengetahuan</a>
+
+      <div class="hamburger" id="hamburger">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </div>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#beranda" class="nav-link">Beranda</a>
+        <a href="#tentang" class="nav-link">Tentang</a>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero">
+    <h1>Selamat Datang di kebun Pengetahuan🍊</h1>
+    <p>Menyediakan buah segar terbaik dari Indonesia ke seluruh dunia.</p>
+    <a href="Proyek Mini.html" class="btn-utama">Eksplor Kebun</a>
+  </header>
+
+  <script>
+    // Script untuk hamburger menu responsif
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.getElementById('nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+      hamburger.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
